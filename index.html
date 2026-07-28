@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Functions Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <h1>JavaScript Functions Practice</h1>
+ 
+  <section>
+    <h2>String Manipulation</h2>
+ 
+    <div class="block">
+      <label>Reverse a String</label>
+      <input type="text" id="reverseInput" placeholder="Enter a string">
+      <button onclick="handleReverse()">Run</button>
+      <p id="reverseResult"></p>
+    </div>
+ 
+    <div class="block">
+      <label>Count Characters</label>
+      <input type="text" id="countInput" placeholder="Enter a string">
+      <button onclick="handleCount()">Run</button>
+      <p id="countResult"></p>
+    </div>
+ 
+    <div class="block">
+      <label>Capitalize Words</label>
+      <input type="text" id="capInput" placeholder="Enter a sentence">
+      <button onclick="handleCapitalize()">Run</button>
+      <p id="capResult"></p>
+    </div>
+  </section>
+ 
+  <section>
+    <h2>Array Functions</h2>
+ 
+    <div class="block">
+      <label>Find Maximum and Minimum (comma-separated numbers)</label>
+      <input type="text" id="minMaxInput" placeholder="e.g. 4, 8, 1, 9, 3">
+      <button onclick="handleMinMax()">Run</button>
+      <p id="minMaxResult"></p>
+    </div>
+ 
+    <div class="block">
+      <label>Sum of Array (comma-separated numbers)</label>
+      <input type="text" id="sumInput" placeholder="e.g. 4, 8, 1, 9, 3">
+      <button onclick="handleSum()">Run</button>
+      <p id="sumResult"></p>
+    </div>
+ 
+    <div class="block">
+      <label>Filter Array (numbers greater than 10)</label>
+      <input type="text" id="filterInput" placeholder="e.g. 4, 15, 8, 22, 3">
+      <button onclick="handleFilter()">Run</button>
+      <p id="filterResult"></p>
+    </div>
+  </section>
+ 
+  <section>
+    <h2>Mathematical Functions</h2>
+ 
+    <div class="block">
+      <label>Factorial</label>
+      <input type="number" id="factInput" placeholder="e.g. 5">
+      <button onclick="handleFactorial()">Run</button>
+      <p id="factResult"></p>
+    </div>
+ 
+    <div class="block">
+      <label>Prime Number Check</label>
+      <input type="number" id="primeInput" placeholder="e.g. 17">
+      <button onclick="handlePrime()">Run</button>
+      <p id="primeResult"></p>
+    </div>
+ 
+    <div class="block">
+      <label>Fibonacci Sequence (number of terms)</label>
+      <input type="number" id="fiboInput" placeholder="e.g. 8">
+      <button onclick="handleFibonacci()">Run</button>
+      <p id="fiboResult"></p>
+    </div>
+  </section>
+ 
+  <script src="main.js"></script>
+</body>
+</html>
+ 
